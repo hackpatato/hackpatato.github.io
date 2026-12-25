@@ -1,52 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/dark.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hackpatato | Security Research</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/dark.css">
-    <style>
-        body { max-width: 750px; margin: 40px auto; padding: 0 20px; font-family: monospace; }
-        .box { border: 1px solid #333; padding: 15px; border-radius: 5px; background: #121212; margin-bottom: 15px; }
-        .tag { background: #222; color: #00ff66; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; }
-        .crypto-title { font-weight: bold; color: #58a6ff; }
-        code { word-break: break-all; display: block; padding: 8px; margin-top: 5px; background: #1c2128; border-radius: 4px; }
-    </style>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/dark.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hackpatato | Security Research</title>
+  <style>
+    :root { color-scheme: dark; --green: #55f598; --line: #303940; }
+    body {
+      max-width: 750px;
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 48px) 18px;
+      background: #0e1216;
+      color: #c7d1da;
+      font: 15px/1.6 ui-monospace, Consolas, monospace;
+      overflow-wrap: anywhere;
+    }
+    header { border-bottom: 1px solid var(--line); }
+    h1, h2, h3 { margin: 0; color: #f0f5fa; line-height: 1.35; }
+    h1 { font-size: clamp(26px, 5vw, 36px); }
+    h2 { margin: 28px 0 12px; font-size: 19px; }
+    h2::before { content: "[ "; }
+    h2::after { content: " ]"; }
+    h1 span, h2::before, h2::after, h3 a, li::marker { color: var(--green); }
+    ul { padding-left: 22px; }
+    a { color: #79bdff; text-underline-offset: 3px; }
+    a:hover { color: white; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+    .box { background: #151b21; border: 1px solid var(--line); padding: 18px; border-radius: 7px; }
+    .tag { display: inline-block; background: #19332a; color: var(--green); padding: 2px 7px; border-radius: 4px; font-size: 13px; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 10px 24px; margin: 0; }
+    dt { font-weight: bold; }
+    dd { margin: 0; min-width: 0; }
+    @media (max-width: 460px) {
+      dl { grid-template-columns: 1fr; gap: 0; }
+      dt:not(:first-child) { margin-top: 12px; }
+    }
+  </style>
+</head>
 <body>
-    <h1>> hackpatato_</h1>
-    <p>16yo | Red Team & Malware Development | Windows Internals & C/C++</p>
-    <hr>
-
-    <h2>[ Current Focus ]</h2>
-    <ul>
+  <header>
+    <h1><span>&gt;</span> hackpatato<span>_</span></h1>
+    <p>16yo | Red Team &amp; Malware Development | Windows Internals &amp; C/C++</p>
+  </header>
+  <main>
+    <section>
+      <h2>Current Focus</h2>
+      <ul>
         <li>Developing low-level C utilities</li>
-        <li>Windows Internals & Win32 API research</li>
-        <li>Evasion & Obfuscation techniques</li>
-    </ul>
-
-    <h2>[ Featured Projects ]</h2>
-    <div class="box">
-        <h3><a href="https://github.com/hackpatato/SailFish-C2-Framework" style="color: #00ff66;">SailFish C2 Framework</a></h3>
+        <li>Windows Internals &amp; Win32 API research</li>
+        <li>Evasion &amp; Obfuscation techniques</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Featured Projects</h2>
+      <article class="box">
+        <h3><a href="https://github.com/hackpatato/SailFish-C2-Framework">SailFish C2 Framework</a></h3>
         <p>A lightweight C2 agent and framework developed in C for OffSec operations and research.</p>
-        <span class="tag">C</span> <span class="tag">Win32 API</span> <span class="tag">Red Team</span>
-    </div>
-
-    <h2>[ Contact ]</h2>
-    <div class="box">
-        <p><strong>Email:</strong> <a href="mailto:mete606mete@proton.me">mete606mete@proton.me</a></p>
-        <p><strong>Matrix:</strong> <code>@hackpatato:matrix.org</code></p>
-        <p><strong>GitHub:</strong> <a href="https://github.com/hackpatato" target="_blank">github.com/hackpatato</a></p>
-        <p><strong>GitBook:</strong> <a href="https://hackpatato.gitbook.io/hackpatato-docs" target="_blank">https://hackpatato.gitbook.io/hackpatato-docs</a></p>
-        <p><strong>Kreosus:</strong> <a href="https://kreosus.com/hackpatato/about" target="_blank">https://kreosus.com/hackpatato/about</a></p>
-
-    </div>
-
-    <h2>[ Support / Donate ]</h2>
-    <div class="box">
-
-
-
-    </div>
+        <span class="tag">C</span>
+        <span class="tag">Win32 API</span>
+        <span class="tag">Red Team</span>
+      </article>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <dl class="box">
+        <dt>Email</dt>
+        <dd><a href="mailto:mete606mete@proton.me">mete606mete@proton.me</a></dd>
+        <dt>Matrix</dt>
+        <dd><code>@hackpatato:matrix.org</code></dd>
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/hackpatato" target="_blank" rel="noopener noreferrer">github.com/hackpatato</a></dd>
+        <dt>GitBook</dt>
+        <dd><a href="https://hackpatato.gitbook.io/hackpatato-docs" target="_blank" rel="noopener noreferrer">hackpatato.gitbook.io/hackpatato-docs</a></dd>
+      </dl>
+    </section>
+    <section>
+      <h2>Support / Donate</h2>
+      <div class="box">
+        <a href="https://kreosus.com/hackpatato/about" target="_blank" rel="noopener noreferrer">Support me on Kreosus ↗</a>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
+
